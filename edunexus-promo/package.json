@@ -1,0 +1,23 @@
+{
+  "name": "edunexus-promo",
+  "version": "1.0.0",
+  "description": "EduNexus Promotional Video - Next-Gen School Management System for Nepal",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render EduNexusPromo out/edunexus-promo.mp4",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.414",
+    "@remotion/google-fonts": "4.0.414",
+    "@remotion/media": "4.0.414",
+    "@remotion/transitions": "4.0.414",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.414"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.4.0"
+  }
+}
